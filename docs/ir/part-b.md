@@ -17,6 +17,7 @@ and nothing is claimed before it exists.
 | [Sprint 3 · Week 1](b/s3-w1.md) | 27 Oct – 2 Nov | The setoran side sheet on web (PIL-432, two stacked PRs still open) and the Pengumuman entry points removed (PIL-436, merged) | B1 B2 B3 B4 B5 B6 B7 |
 | [Sprint 3 · Week 2](b/s3-w2.md) | 3–9 Nov | The pencairan creation flow locked behind the menus that were already gone (PIL-434) and the required-field markers in the setoran forms (PIL-479), both merged | B1 B2 B3 B4 B5 B6 B7 |
 | [Sprint 3 · Week 3](b/s3-w3.md) | 10–16 Nov | Tanggal lahir made optional for a nasabah, across both repositories (PIL-478, both halves merged); the docs page's CDN files pinned and verified against a ZAP alert (be 174, OWASP A08); two reviews on a teammate's pull requests | B1 B2 B3 B4 B5 B6 B7 |
+| [Sprint 4 · Week 1](b/s4-w1.md) | 17–23 Nov | "Bank sampah saya" with an active bank a nasabah chooses and the backend field behind it (PIL-236, both halves merged), then saldo, riwayat, jadwal and pengumuman following that one bank (PIL-235, both halves approved and open); three reviews on teammates' pull requests | B1 B2 B3 B4 B5 B7 |
 
 Later weeks are not listed until they have something in them.
 
@@ -59,6 +60,29 @@ Later weeks are not listed until they have something in them.
     coverage, the case inventory and a reviewer's mutation run are all on
     record; the commit discipline the earlier weeks demonstrate is not.
 
+!!! note "Sprint 4 · Week 1 claims six of seven, and names the one it leaves empty"
+    **B6 is empty there, and the page says why rather than filling it.** None
+    of that week's 75 commits names an OWASP item in its body, on work that
+    moves an authority decision from the client to the server and scopes three
+    endpoints to one membership. That is A01 code, written and tested, and it
+    is **not claimed**, because the criterion scores items named in the commit
+    message at the time. The running total on this site therefore stays at
+    five.
+
+    **B1 there is built on test doubles**, which is why it is the longest B1
+    section on the site: four kinds of double at four layers, each with the
+    reason it is that kind, plus the measured cost of the mock-heavy layer. The
+    criterion's top level names mock and stub for test isolation as its
+    example.
+
+    **Two of its four pull requests are approved and open rather than merged**,
+    so their figures are current rather than final, and the merge order they
+    are waiting on is a wire contract rather than a preference.
+
+    **B4 there is three reviews, and a fourth that is deliberately not
+    counted**: it was posted on a pull request too far along to be useful,
+    withdrawn the same day, and its comments deleted.
+
 !!! info "Two of the week headings are reporting slots, not claim windows"
     The claim windows are now fixed: Sprint 2 ran **6–12 Oct** (Week 1),
     **13–19 Oct** (Week 2) and **20–26 Oct** (Week 3), and Sprint 3 runs
@@ -85,7 +109,9 @@ Sprint 2 · Week 2 claims none because its two reviews are reported on the
 adjacent page. Sprint 2 · Week 2 also claims no B6: PIL-338 had no honest OWASP
 claim to make. An empty criterion is left empty rather than filled with an
 affirmative comment. Sprint 3 · Week 3 claims no B6, for the same reason:
-there was nothing honest to put in it.
+there was nothing honest to put in it. **Sprint 4 · Week 1 claims no B6 for a
+different and worse reason**, and that distinction is kept: the code was there and
+no commit named it, which is a process failure rather than an honest absence.
 
 ## Deep dives
 

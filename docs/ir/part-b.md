@@ -17,7 +17,7 @@ and nothing is claimed before it exists.
 | [Sprint 3 · Week 1](b/s3-w1.md) | 27 Oct – 2 Nov | The setoran side sheet on web (PIL-432, two stacked PRs still open) and the Pengumuman entry points removed (PIL-436, merged) | B1 B2 B3 B4 B5 B6 B7 |
 | [Sprint 3 · Week 2](b/s3-w2.md) | 3–9 Nov | The pencairan creation flow locked behind the menus that were already gone (PIL-434) and the required-field markers in the setoran forms (PIL-479), both merged | B1 B2 B3 B4 B5 B6 B7 |
 | [Sprint 3 · Week 3](b/s3-w3.md) | 10–16 Nov | Tanggal lahir made optional for a nasabah, across both repositories (PIL-478, both halves merged); the docs page's CDN files pinned and verified against a ZAP alert (be 174, OWASP A08); two reviews on a teammate's pull requests | B1 B2 B3 B4 B5 B6 B7 |
-| [Sprint 4 · Week 1](b/s4-w1.md) | 17–23 Nov | "Bank sampah saya" with an active bank a nasabah chooses and the backend field behind it (PIL-236, both halves merged), then saldo, riwayat, jadwal and pengumuman following that one bank (PIL-235, both halves approved and open); three reviews on teammates' pull requests | B1 B2 B3 B4 B5 B7 |
+| [Sprint 4 · Week 1](b/s4-w1.md) | 17–23 Nov | "Bank sampah saya" with an active bank a nasabah chooses and the backend field behind it (PIL-236, both halves merged); three reviews on teammates' pull requests | B1 B2 B3 B4 B5 B7 |
 
 Later weeks are not listed until they have something in them.
 
@@ -62,26 +62,28 @@ Later weeks are not listed until they have something in them.
 
 !!! note "Sprint 4 · Week 1 claims six of seven, and names the one it leaves empty"
     **B6 is empty there, and the page says why rather than filling it.** None
-    of that week's 75 commits names an OWASP item in its body, on work that
-    moves an authority decision from the client to the server and scopes three
-    endpoints to one membership. That is A01 code, written and tested, and it
-    is **not claimed**, because the criterion scores items named in the commit
-    message at the time. The running total on this site therefore stays at
-    five.
+    of that week's 41 commits names an OWASP item in its body, on work that
+    moves an authority decision from the client to the server. That is A01
+    code, written and tested, and it is **not claimed**, because the criterion
+    scores items named in the commit message at the time. The running total on
+    this site therefore stays at five.
 
-    **B1 there is built on test doubles**, which is why it is the longest B1
-    section on the site: four kinds of double at four layers, each with the
-    reason it is that kind, plus the measured cost of the mock-heavy layer. The
-    criterion's top level names mock and stub for test isolation as its
-    example.
+    **B1 there is built on test doubles**, and on one case where the production
+    design was changed so that nothing had to be faked: a hand-written storage
+    stub that can be made to fail on demand, a preview implementation extended
+    to reach one refusal, and a null object that retired the double the empty
+    case used to need. The criterion's top level names mock and stub for test
+    isolation as its example.
 
-    **Two of its four pull requests are approved and open rather than merged**,
-    so their figures are current rather than final, and the merge order they
-    are waiting on is a wire contract rather than a preference.
+    **Both of its pull requests merged inside the window**, so its figures are
+    final. The second ticket of the same feature, PIL-235, was raised on that
+    window's last day and finished on 28 November, so it is claimed on Sprint 4
+    · Week 2 instead and nothing of it is counted on Week 1.
 
-    **B4 there is three reviews, and a fourth that is deliberately not
-    counted**: it was posted on a pull request too far along to be useful,
-    withdrawn the same day, and its comments deleted.
+    **B4 there is three reviews, all written inside the window on its last
+    day, and a fourth that is deliberately not counted**: it was posted on a
+    pull request too far along to be useful, withdrawn the same day, and its
+    comments deleted.
 
 !!! info "Two of the week headings are reporting slots, not claim windows"
     The claim windows are now fixed: Sprint 2 ran **6–12 Oct** (Week 1),
@@ -94,6 +96,12 @@ Later weeks are not listed until they have something in them.
     on **Sprint 3 · Week 2** with its final post-merge figures; PIL-478 was
     also raised 9 Nov and merged 11 Nov, and is reported on **Sprint 3 ·
     Week 3**, the window it landed in.
+
+    PIL-235 crosses the Sprint 4 boundary the same way and is treated the same
+    way: both halves were raised on 23 Nov, the last day of Week 1, and both
+    took further commits and merged on 28 Nov. It is reported on **Sprint 4 ·
+    Week 2** with its final figures, and Week 1 says so on its own page rather
+    than leaving the gap to be noticed.
 
     The two earlier pages do not, and are left as submitted rather than
     retrofitted: **Sprint 1 · Week 3** reports work done 6–12 Oct, and

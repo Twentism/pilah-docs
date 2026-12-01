@@ -18,8 +18,23 @@ and nothing is claimed before it exists.
 | [Sprint 3 · Week 2](b/s3-w2.md) | 3–9 Nov | The pencairan creation flow locked behind the menus that were already gone (PIL-434) and the required-field markers in the setoran forms (PIL-479), both merged | B1 B2 B3 B4 B5 B6 B7 |
 | [Sprint 3 · Week 3](b/s3-w3.md) | 10–16 Nov | Tanggal lahir made optional for a nasabah, across both repositories (PIL-478, both halves merged); the docs page's CDN files pinned and verified against a ZAP alert (be 174, OWASP A08); two reviews on a teammate's pull requests | B1 B2 B3 B4 B5 B6 B7 |
 | [Sprint 4 · Week 1](b/s4-w1.md) | 17–23 Nov | "Bank sampah saya" with an active bank a nasabah chooses and the backend field behind it (PIL-236, both halves merged); three reviews on teammates' pull requests | B1 B2 B3 B4 B5 B7 |
+| [Sprint 4 · Week 2](b/s4-w2.md) | 24–30 Nov | Saldo, riwayat, jadwal and pengumuman all following the nasabah's one active bank (PIL-235, both halves merged); route access answered from a deny-by-default role table, with the backend refusal pinned for a dual-role account and staging fixtures to run it (PIL-492, three pull requests merged); a ZAP scan of the backend; four reviews on teammates' pull requests | B1 B2 B3 B4 B5 B6 B7 |
 
-Later weeks are not listed until they have something in them.
+Sprint 4 has no Week 3, so Sprint 4 · Week 2 is the last week on this list.
+
+!!! note "Sprint 4 · Week 2 claims B6 on a scan, and carries one pull request from outside its window"
+    **B6 is claimed there without a new OWASP item**, which is a different
+    thing from the two weeks before it. A ZAP scan of the backend supplies the
+    criterion's level 3, the scan plus an explanation plus a patch plan for what
+    remains, while the half only a commit can carry is absent for the third week
+    running. The site's count of named items stays at **five**, and that page
+    says so.
+
+    **be 211 merged on 1 December, one day after the window closed**, having
+    been raised and reviewed twice inside it. It is claimed there in full
+    because Sprint 4 has no Week 3 and there is no later page for it, the same
+    boundary choice recorded for [Sprint 1 · Week 3](b/s1-w3.md) and
+    [Sprint 2 · Week 1](b/s2-w1.md). Nothing on this site is claimed twice.
 
 !!! note "Sprint 3 · Week 1 reports B1 and B3 per pull request"
     The three pull requests differ in kind — a primitive built test-first, a

@@ -19,8 +19,23 @@ and nothing is claimed before it exists.
 | [Sprint 3 · Week 3](b/s3-w3.md) | 10–16 Nov | Tanggal lahir made optional for a nasabah, across both repositories (PIL-478, both halves merged); the docs page's CDN files pinned and verified against a ZAP alert (be 174, OWASP A08); two reviews on a teammate's pull requests | B1 B2 B3 B4 B5 B6 B7 |
 | [Sprint 4 · Week 1](b/s4-w1.md) | 17–23 Nov | "Bank sampah saya" with an active bank a nasabah chooses and the backend field behind it (PIL-236, both halves merged); three reviews on teammates' pull requests | B1 B2 B3 B4 B5 B7 |
 | [Sprint 4 · Week 2](b/s4-w2.md) | 24–30 Nov | Saldo, riwayat, jadwal and pengumuman all following the nasabah's one active bank (PIL-235, both halves merged); route access answered from a deny-by-default role table, with the backend refusal pinned for a dual-role account and staging fixtures to run it (PIL-492, three pull requests merged); a ZAP scan of the backend; four reviews on teammates' pull requests | B1 B2 B3 B4 B5 B6 B7 |
+| [Sprint 4 · Week 3](b/s4-w3.md) | 1–7 Dec | Switching between Pengurus and Nasabah on web made legible, with a refresh that no longer re-asks for a role (mobile 326, merged); a confirmation before a setoran is saved, so a mis-picked nasabah is catchable before the saldo moves (PIL-566, mobile 329, merged); a ZAP scan of the backend; one review on a teammate's pull request | B1 B2 B3 B4 B5 B6 B7 |
 
-Sprint 4 has no Week 3, so Sprint 4 · Week 2 is the last week on this list.
+Sprint 4 · Week 3 is the last week on this list. The final presentation is
+10 December 2026.
+
+!!! note "Sprint 4 · Week 3 is level 3 on B3, and its scan was run after its window"
+    **B3 is level 3 there, not level 4**, on two merge requests: the criterion
+    gives level 4 for more than two. That page says so rather than implying
+    otherwise, and part of the reason it has two rather than three is that
+    be 211, which merged inside its window, stays claimed on Sprint 4 · Week 2.
+
+    **Its B6 scan was run on 11 December**, after the window closed, and the
+    page prints the date. It is a **separate run against newer code** from the
+    1 December scan that Sprint 4 · Week 2 stands on, diffed against it rather
+    than presented as the same evidence, and the one difference between the two
+    runs turned out to be a loss of reach in the scanning kit rather than a
+    security improvement.
 
 !!! note "Sprint 4 · Week 2 claims B6 on a scan, and carries one pull request from outside its window"
     **B6 is claimed there without a new OWASP item**, which is a different
@@ -32,9 +47,11 @@ Sprint 4 has no Week 3, so Sprint 4 · Week 2 is the last week on this list.
 
     **be 211 merged on 1 December, one day after the window closed**, having
     been raised and reviewed twice inside it. It is claimed there in full
-    because Sprint 4 has no Week 3 and there is no later page for it, the same
-    boundary choice recorded for [Sprint 1 · Week 3](b/s1-w3.md) and
-    [Sprint 2 · Week 1](b/s2-w1.md). Nothing on this site is claimed twice.
+    because that page was written as the project's last one and there was no
+    later page for it, the same boundary choice recorded for
+    [Sprint 1 · Week 3](b/s1-w3.md) and [Sprint 2 · Week 1](b/s2-w1.md).
+    [Sprint 4 · Week 3](b/s4-w3.md) now covers 1 to 7 December and does not
+    re-claim it. Nothing on this site is claimed twice.
 
 !!! note "Sprint 3 · Week 1 reports B1 and B3 per pull request"
     The three pull requests differ in kind — a primitive built test-first, a

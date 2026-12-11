@@ -26,16 +26,12 @@ Sprint 4 · Week 3 is the last week on this list. The final presentation is
 
 !!! note "Sprint 4 · Week 3 is level 3 on B3, and its scan was run after its window"
     **B3 is level 3 there, not level 4**, on two merge requests: the criterion
-    gives level 4 for more than two. That page says so rather than implying
-    otherwise, and part of the reason it has two rather than three is that
-    be 211, which merged inside its window, stays claimed on Sprint 4 · Week 2.
+    gives level 4 for more than two.
 
     **Its B6 scan was run on 11 December**, after the window closed, and the
-    page prints the date. It is a **separate run against newer code** from the
-    1 December scan that Sprint 4 · Week 2 stands on, diffed against it rather
-    than presented as the same evidence, and the one difference between the two
-    runs turned out to be a loss of reach in the scanning kit rather than a
-    security improvement.
+    page prints the date. The one difference from the previous run turned out to
+    be a loss of reach in the scanning kit rather than a security improvement,
+    and the page reports it that way.
 
 !!! note "Sprint 4 · Week 2 claims B6 on a scan, and carries one pull request from outside its window"
     **B6 is claimed there without a new OWASP item**, which is a different
@@ -50,8 +46,7 @@ Sprint 4 · Week 3 is the last week on this list. The final presentation is
     because that page was written as the project's last one and there was no
     later page for it, the same boundary choice recorded for
     [Sprint 1 · Week 3](b/s1-w3.md) and [Sprint 2 · Week 1](b/s2-w1.md).
-    [Sprint 4 · Week 3](b/s4-w3.md) now covers 1 to 7 December and does not
-    re-claim it. Nothing on this site is claimed twice.
+    Nothing on this site is claimed twice.
 
 !!! note "Sprint 3 · Week 1 reports B1 and B3 per pull request"
     The three pull requests differ in kind — a primitive built test-first, a
